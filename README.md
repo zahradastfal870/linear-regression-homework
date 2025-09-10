@@ -1,4 +1,6 @@
-# CS5710 Homework 1 - Linear Regression (Question 7)
+# Machine Learning Project - Linear Regression
+
+CS5710 Homework 1 - Question 7
 
 **Student:** Zahra Dastfal  
 **Student ID:** 700777425  
